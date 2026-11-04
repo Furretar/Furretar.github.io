@@ -43,7 +43,7 @@ All my Cantonese content is sourced from HulK. You can contact him on the [Refol
 - Hunter x Hunter
 - Chainsaw Man
 - JoJo no kimyou na bouken
-### iQiYi ([Tutorial For Downloading](https://youtu.be/GWCycLCprEU))
+### iQiYi
 - [Slam Dunk Mainland Dub](https://www.iqiyi.com/tvg/to_page_url?album_id=MjAyOTE4MTAx&app_version=13.124.24146&ext_params=rpage%3Dcategory_lib.1009%26block%3Dpca_list_perdoc%26rseat%3Dtitle_30%26r%3D202918101%26ps2%3D%26s2%3D%26vfrm%3Dcategory_lib.1009%26vfrmblk%3Dpca_list_perdoc%26vfrmrst%3Dtitle_30&on_record=1&timestamp=1766652828995&tv_id=MzkwMjQ0MDAw&sign=BFE45C0180F679E86F7815814CFB36C1)
 - [Slam Dunk Movie Mainland Dub](https://www.iqiyi.com/v_uh5s06s0aw.html?vfrmblk=pca_list_perdoc&r=8124837059273601&block=pca_list_perdoc&rpage=category_lib.1009&rseat=title_208&vfrm=category_lib.1009&vfrmrst=title_208 )
 ### Antoc (Requires Aliyun Drive)
