@@ -1,14 +1,6 @@
 # Mandarin Dubs
 I upload Mandarin dubs of anime at [https://nyaa.si/user/Furretar](https://nyaa.si/user/Furretar). My goal is to optimize my uploads for language learning.
 
-## Contact
-To contact me, you can use my Discord ID (preferred): `furretar`
-
-or my email:
-	```
-	wyattpetrock@gmail.com
-	```
-	
 ## Info
 Since Mainland China tends to focus more on domestic media, the majority of Mandarin anime dubs are actually from Taiwan. Mainland and Taiwanese Mandarin are about as similar as British and American English. There is a slight difference in accent, a few different words, and a few different pronunciations, but are mostly the same. Almost all Mainland Chinese dubs are hosted on bilibili, with the exception of some movies and a few shows. Many Taiwanese dubs I've uploaded are from [Bahamut](https://ani.gamer.com.tw/). The rest are remuxed or raw recorded TV broadcasts, with mediocre audio quality. I source these mainly from [antoc.cn](www.antoc.cn/).
 
@@ -24,7 +16,6 @@ There is some more information, and another collection of mandarin dubs at
 All my Cantonese content is sourced from HulK. You can contact him on the [Refold Cantonese Discord server](https://refold.la/join/), or on the [CantoCaptions discord server](https://github.com/notHulK11/CantoCaptions).
 
 ## Known Issues
-Please contact me if you find any other issues with a torrent I've uploaded.
 
 - Jojo s1e18 desyncs
 - Blue lock s1 subs should be traditional
@@ -64,7 +55,6 @@ Please contact me if you find any other issues with a torrent I've uploaded.
 ### Tencent Video
 - [Mainland naruto, orignal and shippuden](https://v.qq.com/x/cover/mzc00200s6u45af/z41011n9rb6.html)
 ### Bahamut/ani.gamer.tw (Taiwanese)
-I personally have no interest in these shows, but I will consider uploading them if requested.
 
 - 25835 all 棒球大聯盟 第二季
 - 28470 all 棒球大聯盟 第三季
